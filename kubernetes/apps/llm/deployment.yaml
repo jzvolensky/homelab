@@ -22,7 +22,7 @@ spec:
             # correct while the loader failed on it).
             initContainers:
                 - name: fetch-model
-                  image: curlimages/curl:latest@sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93
+                  image: curlimages/curl:latest@sha256:7e4453d5b75226300a567e6b7b865d8c0da503d1550bbf5cd57849d69c8d9d4c
                   securityContext:
                       runAsUser: 0 # hostPath is root-owned
                   env:
@@ -51,7 +51,7 @@ spec:
                         mountPath: /models
             containers:
                 - name: llama-server
-                  image: ghcr.io/ggml-org/llama.cpp:server-vulkan@sha256:4bce66a7831e1d396f49d433eb738b9ef1edc20002f5a0d5099b15282d01d13f
+                  image: ghcr.io/ggml-org/llama.cpp:server-vulkan@sha256:26e167b6805863311ee5b5c37f53dc6c9a6d65d52d992f6c73efaa644a4d0025
                   imagePullPolicy: Always
                   securityContext:
                       privileged: true
