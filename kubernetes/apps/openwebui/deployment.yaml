@@ -19,7 +19,7 @@ spec:
             containers:
                 - name: openwebui
                   # Moving tag; pin to a release tag if an update breaks things.
-                  image: ghcr.io/open-webui/open-webui:main@sha256:59b912d4246103c7285de0e9a5f2f6586614c06b4c4e46edc51a8f29e7b099a5
+                  image: ghcr.io/open-webui/open-webui:main@sha256:f9984c5ea8605e8035323c50342928f0ce2638c248484e4c483fb4946f0a90d9
                   imagePullPolicy: IfNotPresent
                   env:
                       # Backend: the cluster llama-server (OpenAI-compatible).
